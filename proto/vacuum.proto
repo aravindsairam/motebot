@@ -425,7 +425,7 @@ message CleaningJob {
   string direction = 6;      // "": the robot's setting (RobotSettings). "auto": whichever needs fewer turns.
                              // "x", "y", or degrees from the map's x axis as a number ("45"): rows that way
   uint32 passes = 7;         // 1, or 2 for a second pass at right angles; 0 means 1
-  Option edges = 8;          // a pass along walls and furniture after the rows (default: off)
+  Option edges = 8;          // a pass along walls and furniture before the rows (default: the robot's setting)
   Option return_to_dock = 9; // dock when finished (default: on)
   string room = 10;          // WHAT_ROOM: the room's name
 }
